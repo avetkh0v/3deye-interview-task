@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/benchmarks/">
+    <Project Path="benchmarks/3dEYE.FileSorter.Benchmarks/3dEYE.FileSorter.Benchmarks.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/3dEYE.Common/3dEYE.Common.csproj" />
+    <Project Path="src/3dEYE.FileSorter/3dEYE.FileSorter.csproj" />
+    <Project Path="src/3dEYE.TestFileGenerator/3dEYE.TestFileGenerator.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/3dEYE.Common.UnitTests/3dEYE.Common.UnitTests.csproj" />
+    <Project Path="tests/3dEYE.FileSorter.UnitTests/3dEYE.FileSorter.UnitTests.csproj" />
+    <Project Path="tests/3dEYE.TestFileGenerator.UnitTests/3dEYE.TestFileGenerator.UnitTests.csproj" />
+  </Folder>
+</Solution>
