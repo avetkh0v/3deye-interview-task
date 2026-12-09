@@ -12,12 +12,10 @@ public class FileSorterBenchmarks
     private DirectoryInfo? _directory;
     private string? _outputPath;
 
-    // [Params(50, 1024)]
-    [Params(50, 100)]
+    [Params(50, 1024)]
     public int SizeMiB { get; set; }
 
-    // [Params(1, 4)]
-    [Params(1, 2)]
+    [Params(1, 4)]
     public int Workers { get; set; }
 
     [GlobalSetup]
